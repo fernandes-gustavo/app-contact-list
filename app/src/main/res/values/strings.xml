@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Contact List</string>
+    <string name="title">Meus Contatos</string>
+    <string name="new_ctt">Novo Contato</string>
+    <string name="name">Nome</string>
+    <string name="phone">Telefone</string>
+    <string name="email">Email</string>
+    <string name="save">Salvar</string>
+    <string name="validate_error">Nome e Telefone são obrigatórios</string>
+</resources>
